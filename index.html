@@ -52,7 +52,13 @@
     <p>Ereignisse ergänzen: <code>data.js</code> bearbeiten.</p>
   </footer>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <!-- data.js und app.js mit Zeitstempel laden, damit nach einem Update kein veralteter Browser-Cache greift -->
+  <script>
+    (function () {
+      var v = Date.now();
+      document.write('<script src="data.js?v=' + v + '"><\/script>');
+      document.write('<script src="app.js?v=' + v + '"><\/script>');
+    })();
+  </script>
 </body>
 </html>
