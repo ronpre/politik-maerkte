@@ -448,6 +448,54 @@ window.EVENTS = [
       { asset: "Yen", class: "waehrung", move: null, unit: "%", window: "10. Juli – 5. Aug.", note: "USD/JPY von rund 162 auf intraday 141,7" }
     ],
     aftermath: "Der Nikkei holt einen Großteil der Verluste in den Folgetagen wieder auf."
+  },
+  {
+    id: "warsh-nominierung",
+    date: "2026-01-30",
+    region: "USA",
+    category: "geld",
+    title: "Trump nominiert Warsh als Fed-Chef",
+    decision: "Präsident Trump benennt Kevin Warsh als Nachfolger von Fed-Chef Powell.",
+    channel: "Warsh gilt als Verfechter einer unabhängigen, eher straffen Geldpolitik – die Angst vor einer politisch gelenkten Fed und Geldentwertung lässt nach.",
+    reactions: [
+      { asset: "Silber", class: "rohstoffe", move: -31.4, unit: "%", window: "1 Tag" },
+      { asset: "Gold", class: "rohstoffe", move: -11.4, unit: "%", window: "1 Tag", note: "Schluss bei 4.745 $ je Unze; einen Tag zuvor zeitweise rund 5.600 $" },
+      { asset: "Dollar-Index", class: "waehrung", move: 0.8, unit: "%", window: "1 Tag", note: "auf 97,09" },
+      { asset: "S&P 500", class: "aktien", move: -0.4, unit: "%", window: "1 Tag", note: "intraday bis −1,1 %" }
+    ],
+    aftermath: "Der Senat bestätigt Warsh im Mai 2026."
+  },
+  {
+    id: "iran-krieg",
+    date: "2026-02-28",
+    region: "USA / Israel / Iran",
+    category: "geo",
+    title: "Angriffe auf Iran und Blockade der Straße von Hormus",
+    decision: "USA und Israel greifen Iran an; Iran antwortet mit Raketen auf Ziele in der Region, der Tankerverkehr durch die Straße von Hormus kommt praktisch zum Erliegen.",
+    channel: "Durch die Meerenge fließt rund ein Fünftel des weltweiten Öls – fällt sie aus, drohen Angebotsengpass und Inflationsschub, besonders für Importeure wie Japan.",
+    reactions: [
+      { asset: "Brent", class: "rohstoffe", move: 9, unit: "%", window: "2. März (früher Handel)", note: "auf rund 79 $ je Barrel (intraday)" },
+      { asset: "Brent", class: "rohstoffe", move: null, unit: "%", window: "bis 9. März", note: "zeitweise über 119 $ je Barrel (intraday), rund 50 % über dem Vorkriegsniveau" },
+      { asset: "Nikkei 225", class: "aktien", move: null, unit: "%", window: "9. März", note: "Schluss mehr als −5 %, intraday bis −7 %" },
+      { asset: "KOSPI", class: "aktien", move: null, unit: "%", window: "9. März", note: "rund −6 %, zeitweise −8 %" }
+    ],
+    aftermath: "Anfang April folgt eine Waffenruhe; der Konflikt flammt im Sommer erneut auf."
+  },
+  {
+    id: "midterms-2026",
+    date: "2026-11-04",
+    region: "USA",
+    category: "wahl",
+    title: "Demokraten gewinnen beide Kammern bei den Midterms",
+    decision: "Bei den Zwischenwahlen am 3. November erobern die Demokraten Repräsentantenhaus und Senat.",
+    channel: "Eine geteilte Regierung bremst neue Schulden und Zollpläne – Anleger erwarten weniger Überraschungen und weniger Defizit.",
+    reactions: [
+      { asset: "Dow Jones", class: "aktien", move: 3.0, unit: "%", window: "1 Tag", note: "+1.569 Punkte, bester Tag seit 9. April 2025" },
+      { asset: "S&P 500", class: "aktien", move: 1.6, unit: "%", window: "1 Tag", note: "bester Tag seit drei Monaten" },
+      { asset: "Nasdaq Composite", class: "aktien", move: 1.4, unit: "%", window: "1 Tag" },
+      { asset: "US 10J-Rendite", class: "anleihen", move: -7, unit: "Bp", window: "1 Tag", note: "von 4,95 % auf 4,88 %" }
+    ],
+    aftermath: "Für Trumps zweite Amtshälfte wird Gesetzgebung nur noch mit Kompromissen möglich."
   }
 ];
 
@@ -542,5 +590,17 @@ window.SOURCES = {
   ],
   "genf": [
     "https://www.pbs.org/newshour/economy/dow-leaps-1100-points-following-a-90-day-truce-in-the-u-s-china-trade-war"
+  ],
+  "warsh-nominierung": [
+    "https://fortune.com/2026/01/31/what-happened-gold-silver-dollar-markets-kevin-warsh-fed-reaction/",
+    "https://www.thenationalnews.com/business/markets/2026/01/31/gold-price-today-silver-rate-down-fed-chair-kevin-marsh-trump"
+  ],
+  "iran-krieg": [
+    "https://www.aljazeera.com/economy/2026/3/2/oil-prices-rise-sharply-after-us-israeli-attacks-on-iran",
+    "https://www.aljazeera.com/economy/2026/3/9/oil-soars-past-100-a-barrel-amid-iran-war"
+  ],
+  "midterms-2026": [
+    "https://www.newschannel5.com/politics/economy/us-stocks-rally-toward-their-best-day-in-3-months-and-the-dow-soars-more-than-1-000-points",
+    "https://abc30.com/post/dow-surges-1000-points-democrats-take-control-congress/20015354/"
   ]
 };
