@@ -26,7 +26,7 @@
     /* Überblick */
     .glance {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 12px;
       margin: 8px 0 8px;
       padding: 0;
@@ -139,8 +139,12 @@
     .sources li + li { margin-top: 4px; }
     .sources a { color: inherit; }
 
+    .glance strong { font-size: 17px; hyphens: auto; }
+    @media (max-width: 860px) {
+      .glance { grid-template-columns: repeat(3, 1fr); }
+    }
     @media (max-width: 720px) {
-      .glance { grid-template-columns: 1fr; }
+      .glance { grid-template-columns: repeat(2, 1fr); }
       .cols { grid-template-columns: 1fr; }
       .page { padding: 0 16px; }
     }
@@ -156,8 +160,9 @@
     <p class="kicker">Tipps aus der Wissenschaft</p>
     <h1>Gesund leben</h1>
     <p class="lede">
-      Was wirklich in die Dose gehört, wann glutenfrei sinnvoll ist und welche Bewegung
-      Herz und Abwehr stärkt – mit den Ratschlägen von Dr. Kurt Mosetter im Vordergrund.
+      Was wirklich in die Dose gehört, wann glutenfrei sinnvoll ist, welche Bewegung
+      Herz und Abwehr stärkt und wie viel Zucker verträglich ist – mit den Ratschlägen
+      von Dr. Kurt Mosetter im Vordergrund.
     </p>
     <p class="stand">Stand: Dezember 2026 · wird monatlich auf neue Erkenntnisse geprüft</p>
   </header>
@@ -167,6 +172,8 @@
       <li><a href="#ergaenzung"><span class="num">01</span><strong>Nahrungs&shy;ergänzung</strong><span>Wenig, aber gezielt</span></a></li>
       <li><a href="#glutenfrei"><span class="num">02</span><strong>Glutenfrei</strong><span>Weniger Weizen, mehr Vielfalt</span></a></li>
       <li><a href="#bewegung"><span class="num">03</span><strong>Bewegung</strong><span>Für Herz und Immunsystem</span></a></li>
+      <li><a href="#zucker"><span class="num">04</span><strong>Zucker</strong><span>Weniger Süßes, mehr Faser</span></a></li>
+      <li><a href="#rhythmus"><span class="num">05</span><strong>Rhythmus</strong><span>Essenszeiten und Schlaf</span></a></li>
     </ul>
 
     <section class="person" aria-labelledby="wer">
@@ -294,6 +301,65 @@
         </table>
       </div>
     </section>
+
+    <!-- 4 -->
+    <section class="topic" id="zucker" aria-labelledby="h-zucker">
+      <h2 id="h-zucker">Zucker und Fruchtzucker</h2>
+      <p class="intro">Mosetters Kernthema. Hier sind er und die Forschung sich in der Richtung einig – nur nicht im Ton.</p>
+
+      <div class="cols">
+        <div class="box m">
+          <p class="label">Mosetter rät</p>
+          <ul>
+            <li><b>Zucker meiden</b>: Er macht süchtig, stellt den Stoffwechsel um und schwächt die Abwehr.</li>
+            <li><b>Fruchtzucker in Maßen</b>: viel davon, etwa aus Säften, Bananen und Äpfeln, belastet die Leber.</li>
+            <li><b>Lieber Beeren</b>: Heidelbeeren, Himbeeren, Johannis- und Brombeeren haben wenig Fruchtzucker.</li>
+            <li>Obst ja, aber <b>nicht unbedingt abends</b>.</li>
+          </ul>
+        </div>
+
+        <div class="box s">
+          <p class="label">Stand der Forschung</p>
+          <ul>
+            <li><b>WHO</b>: freie Zucker unter 10 % der Kalorien (rund 50 g am Tag), besser unter 5 % – etwa 6 Teelöffel.</li>
+            <li>Dazu zählen auch <b>Honig, Sirup und Fruchtsaft</b>, nicht aber der Zucker in frischem Obst und Gemüse.</li>
+            <li>Fruchtzucker aus <b>gesüßten Getränken</b> erhöht in Studien die Anzeichen einer Fettleber.</li>
+            <li>Mindestens <b>30 g Ballaststoffe</b> am Tag (DGE): aus Hülsenfrüchten, Nüssen, Vollkorn, Gemüse und Obst.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip">
+        <strong>Einfacher Einstieg:</strong> gesüßte Getränke und Säfte durch Wasser oder Tee ersetzen, Obst ganz essen statt
+        trinken – und Süßes bewusst als Ausnahme genießen.
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="topic" id="rhythmus" aria-labelledby="h-rhythmus">
+      <h2 id="h-rhythmus">Rhythmus und Erholung</h2>
+      <p class="intro">Nicht nur was, auch wann und wie viel Pause zählt.</p>
+
+      <div class="cols">
+        <div class="box m">
+          <p class="label">Mosetter rät</p>
+          <ul>
+            <li><b>„Man darf fast alles, nur nicht immer.“</b></li>
+            <li><b>Kartoffeln und Reis</b> sind kein Problem – besser mittags als abends.</li>
+            <li><b>Im Wechsel essen</b>: Bei empfindlichem Darm etwa Gluten reduzieren und nur ab und zu essen.</li>
+          </ul>
+        </div>
+
+        <div class="box s">
+          <p class="label">Stand der Forschung</p>
+          <ul>
+            <li>Erwachsene brauchen <b>mindestens 7 Stunden Schlaf</b> (US-Gesundheitsbehörde CDC).</li>
+            <li>Wer genug schläft, wird laut CDC <b>seltener krank</b>.</li>
+            <li>Ob die <b>Tageszeit der Kohlenhydrate</b> für Gesunde eine Rolle spielt, ist noch nicht eindeutig geklärt.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </div>
 
   <footer class="foot">
@@ -313,6 +379,12 @@
           <a href="https://medizin-transparent.at/gluten/">Medizin transparent</a></li>
         <li>Bewegung: <a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity">WHO</a> ·
           <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6523821/">Nieman &amp; Wentz 2019, Bewegung und Immunsystem</a></li>
+        <li>Zucker und Ballaststoffe: <a href="https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children">WHO-Zuckerempfehlung</a> ·
+          <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">WHO gesunde Ernährung</a> ·
+          <a href="https://pubmed.ncbi.nlm.nih.gov/35889803/">Lee et al. 2022, Fruchtzucker und Fettleber</a> ·
+          <a href="https://www.dge.de/wissenschaft/referenzwerte/ballaststoffe/">DGE Ballaststoffe</a> ·
+          <a href="https://www.qs24.tv/2025/09/10/zucker-fructose-einfachzucker/">Mosetter-Interview zu Fruchtzucker (QS24)</a></li>
+        <li>Schlaf: <a href="https://www.cdc.gov/sleep/about/index.html">CDC, About Sleep</a></li>
       </ul>
       <p>Keine medizinische Beratung. Bei Beschwerden, Schwangerschaft oder Medikamenten vor einer Umstellung ärztlich beraten lassen.</p>
     </div>
