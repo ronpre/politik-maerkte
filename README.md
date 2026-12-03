@@ -34,5 +34,9 @@ Dann <http://localhost:8765> öffnen.
 
 ## Hinweis zu den Daten
 
+Der Zeitstrahl zeigt immer die **10 jüngsten** politischen Entscheidungen mit belegter Marktreaktion.
+Ein geplanter Auftrag prüft jeden Montag, ob es neue gibt. Für jedes neue Ereignis wird das älteste entfernt.
+Gibt es nichts Neues, bleibt alles unverändert.
+
 Die Werte sind gerundet und aus öffentlicher Berichterstattung zusammengetragen.
 Vor der Veröffentlichung gegen Primärquellen prüfen. Keine Anlageberatung.
