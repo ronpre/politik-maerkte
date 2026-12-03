@@ -318,5 +318,136 @@ window.EVENTS = [
       { asset: "Nasdaq Composite", class: "aktien", move: 4.4, unit: "%", window: "1 Tag" }
     ],
     aftermath: "Der S&P 500 hat damit die Verluste seit dem 2. April weitgehend aufgeholt."
+  },
+  {
+    id: "euro-rettungsschirm",
+    date: "2010-05-10",
+    region: "Eurozone",
+    category: "regulierung",
+    title: "Euro-Rettungsschirm und EZB-Anleihekäufe",
+    decision: "EU und IWF spannen am Wochenende einen Rettungsschirm von rund 750 Mrd. € auf; die EZB beginnt Staatsanleihen zu kaufen (SMP).",
+    channel: "Die Gemeinschaft haftet faktisch für angeschlagene Mitglieder – das Risiko eines ungeordneten Staatsbankrotts sinkt.",
+    reactions: [
+      { asset: "IBEX 35", class: "aktien", move: 14.4, unit: "%", window: "1 Tag" },
+      { asset: "CAC 40", class: "aktien", move: 9.7, unit: "%", window: "1 Tag" },
+      { asset: "DAX", class: "aktien", move: 5.3, unit: "%", window: "1 Tag" },
+      { asset: "Griechische Staatsanleihen", class: "anleihen", move: null, unit: "Bp", window: "1 Tag", note: "Renditen fallen stark" }
+    ],
+    aftermath: "Die Entlastung hält nur kurz – 2011 eskaliert die Krise in Italien und Spanien."
+  },
+  {
+    id: "us-schuldenstreit-2011",
+    date: "2011-08-02",
+    region: "USA",
+    category: "fiskal",
+    title: "Schuldenobergrenze in letzter Minute – dann Herabstufung",
+    decision: "Der Kongress erhöht die Schuldenobergrenze erst kurz vor der Zahlungsunfähigkeit; am 5. August entzieht S&P den USA das AAA-Rating.",
+    channel: "Politischer Stillstand wird selbst zum Risiko; paradoxerweise flüchten Anleger trotzdem in US-Staatsanleihen und Gold.",
+    reactions: [
+      { asset: "S&P 500", class: "aktien", move: -6.7, unit: "%", window: "8. August" },
+      { asset: "Gold", class: "rohstoffe", move: null, unit: "%", window: "bis 23. August", note: "Rekord über 1.900 $ je Unze" },
+      { asset: "US 10J-Rendite", class: "anleihen", move: null, unit: "Bp", window: "August", note: "fällt trotz Herabstufung" }
+    ],
+    aftermath: "Schuldenobergrenzen-Streits wiederholen sich 2013 und 2023."
+  },
+  {
+    id: "taper-tantrum",
+    date: "2013-05-22",
+    region: "USA",
+    category: "geld",
+    title: "„Taper Tantrum“",
+    decision: "Fed-Chef Bernanke deutet an, die Anleihekäufe bald zu drosseln.",
+    channel: "Schon das Signal weniger Notenbank-Liquidität verteuert Kapital – besonders für Schwellenländer mit Leistungsbilanzdefizit.",
+    reactions: [
+      { asset: "US 10J-Rendite", class: "anleihen", move: 140, unit: "Bp", window: "Mai–Sept.", note: "von rund 1,6 % auf etwa 3 %" },
+      { asset: "Schwellenländer-Währungen", class: "waehrung", move: null, unit: "%", window: "Sommer", note: "„Fragile Five“ geraten unter Druck, Rupie auf Rekordtief" }
+    ],
+    aftermath: "Seitdem kündigen Notenbanken Kurswechsel deutlich vorsichtiger an."
+  },
+  {
+    id: "ezb-qe",
+    date: "2015-01-22",
+    region: "Eurozone",
+    category: "geld",
+    title: "EZB startet breites Anleihekaufprogramm",
+    decision: "Die EZB kündigt Käufe von 60 Mrd. € pro Monat an, überwiegend Staatsanleihen.",
+    channel: "Mehr Notenbankgeld drückt Renditen und Euro – Exporteure und Aktien profitieren.",
+    reactions: [
+      { asset: "EUR/USD", class: "waehrung", move: null, unit: "%", window: "1 Tag", note: "tiefster Stand seit rund 11 Jahren" },
+      { asset: "DAX", class: "aktien", move: null, unit: "%", window: "1 Tag", note: "Rekordhoch" }
+    ],
+    aftermath: "Im April 2015 rentieren zehnjährige Bundesanleihen nahe null."
+  },
+  {
+    id: "yuan-abwertung",
+    date: "2015-08-11",
+    region: "China",
+    category: "geld",
+    title: "China wertet den Yuan ab",
+    decision: "Die Volksbank Chinas ändert die Festsetzung des Referenzkurses und lässt den Yuan an einem Tag rund 1,9 % fallen.",
+    channel: "Signal schwächeren Wachstums und Angst vor einem Abwertungswettlauf – Rohstoffe und Schwellenländer geraten unter Druck.",
+    reactions: [
+      { asset: "USD/CNY", class: "waehrung", move: null, unit: "%", window: "1 Tag", note: "stärkste Abwertung seit 1994" },
+      { asset: "Shanghai Composite", class: "aktien", move: -8.5, unit: "%", window: "24. August" },
+      { asset: "Dow Jones", class: "aktien", move: null, unit: "%", window: "24. August", note: "intraday über 1.000 Punkte im Minus" }
+    ],
+    aftermath: "Der Crash im August 2015 trifft weltweit die Aktienmärkte."
+  },
+  {
+    id: "italien-2018",
+    date: "2018-05-29",
+    region: "Italien",
+    category: "wahl",
+    title: "Regierungskrise in Italien",
+    decision: "Nach dem Veto des Präsidenten gegen einen euroskeptischen Finanzminister droht eine Neuwahl als Abstimmung über den Euro.",
+    channel: "Das Euro-Austrittsrisiko wird wieder eingepreist – zuerst bei kurzlaufenden italienischen Anleihen.",
+    reactions: [
+      { asset: "Italien 2J-Rendite", class: "anleihen", move: 150, unit: "Bp", window: "1 Tag", note: "mehr als 150 Bp, größter Anstieg seit Jahrzehnten" },
+      { asset: "FTSE MIB", class: "aktien", move: -2.7, unit: "%", window: "1 Tag" }
+    ],
+    aftermath: "Wenige Tage später steht eine Koalitionsregierung, die Märkte beruhigen sich."
+  },
+  {
+    id: "next-generation-eu",
+    date: "2020-07-21",
+    region: "EU",
+    category: "fiskal",
+    title: "Wiederaufbaufonds „Next Generation EU“",
+    decision: "Der EU-Gipfel beschließt einen 750-Mrd.-€-Fonds, finanziert über gemeinsame EU-Anleihen.",
+    channel: "Erstmals gemeinsame Schulden in großem Stil – Risikoaufschläge für Südeuropa sinken, der Euro gewinnt Vertrauen.",
+    reactions: [
+      { asset: "Italien–Bund-Spread", class: "anleihen", move: null, unit: "Bp", window: "Wochen", note: "deutlich enger" },
+      { asset: "EUR/USD", class: "waehrung", move: null, unit: "%", window: "bis Ende Juli", note: "spürbar fester" }
+    ],
+    aftermath: "Die EU wird zu einem der größten Anleiheemittenten in Euro."
+  },
+  {
+    id: "macron-neuwahl",
+    date: "2024-06-09",
+    region: "Frankreich",
+    category: "wahl",
+    title: "Macron löst die Nationalversammlung auf",
+    decision: "Nach der Europawahl ruft Präsident Macron überraschend Neuwahlen aus.",
+    channel: "Mögliche Regierungen von Rand-Parteien mit teuren Programmen wecken Zweifel an Frankreichs Haushaltsdisziplin.",
+    reactions: [
+      { asset: "CAC 40", class: "aktien", move: -6.2, unit: "%", window: "1 Woche", note: "schwächste Woche seit März 2022" },
+      { asset: "Frankreich–Bund-Spread", class: "anleihen", move: null, unit: "Bp", window: "1 Woche", note: "rund 80 Bp, höchster Stand seit 2017" },
+      { asset: "Französische Bankaktien", class: "aktien", move: null, unit: "%", window: "1 Woche", note: "überdurchschnittliche Verluste" }
+    ],
+    aftermath: "Ein Parlament ohne Mehrheit; die Haushaltsfrage bleibt ein Dauerthema."
+  },
+  {
+    id: "boj-carry",
+    date: "2024-07-31",
+    region: "Japan",
+    category: "geld",
+    title: "Bank of Japan erhöht den Leitzins",
+    decision: "Die BoJ hebt den Leitzins auf 0,25 % an und kündigt weniger Anleihekäufe an.",
+    channel: "Kredite in billigen Yen zur Finanzierung anderer Anlagen („Carry Trade“) werden aufgelöst – verstärkt durch schwache US-Arbeitsmarktdaten.",
+    reactions: [
+      { asset: "Nikkei 225", class: "aktien", move: -12.4, unit: "%", window: "5. August", note: "größter Tagesverlust seit 1987" },
+      { asset: "Yen", class: "waehrung", move: null, unit: "%", window: "Juli–August", note: "USD/JPY von rund 161 auf etwa 142" }
+    ],
+    aftermath: "Der Nikkei holt einen Großteil der Verluste in den Folgetagen wieder auf."
   }
 ];
