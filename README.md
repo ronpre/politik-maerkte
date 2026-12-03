@@ -14,6 +14,7 @@ Reines HTML/CSS/JS, ohne Build-Schritt.
 | `style.css`  | Gestaltung (hell/dunkel)                         |
 | `app.js`     | Filter, Suche, Übersichtsachse, Karten           |
 | `data.js`    | **Alle Ereignisse** – hier neue Einträge ergänzen |
+| `gesundheit.html` | Zweite Seite „Gesund leben“: Tipps zu Nahrungsergänzung, glutenfreier Ernährung und Bewegung |
 
 ## Lokal ansehen
 

@@ -56,8 +56,22 @@ body {
   padding: 0 24px;
 }
 
+/* Seitennavigation */
+.sitenav {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 20px 24px 0;
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+.sitenav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.sitenav a:hover { color: var(--ink); }
+.sitenav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.sitenav a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
 /* Kopf */
-.masthead { padding-top: 64px; padding-bottom: 28px; }
+.masthead { padding-top: 40px; padding-bottom: 28px; }
 .kicker {
   margin: 0 0 8px;
   font-size: 13px;

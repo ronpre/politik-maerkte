@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gesund leben – Tipps aus der Wissenschaft</title>
+  <meta name="description" content="Nahrungsergänzung, glutenfreie Ernährung und Bewegung für Herz und Immunsystem – mit den Ratschlägen von Dr. Kurt Mosetter und dem Stand der Forschung.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root {
+      --mosetter: #2f7a6b;
+      --mosetter-bg: #e9f3f0;
+      --science: #4f5d6b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --mosetter: #7cc7b5;
+        --mosetter-bg: #1c2a27;
+        --science: #9fb0c0;
+      }
+    }
+
+    .page { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    /* Überblick */
+    .glance {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 8px 0 8px;
+      padding: 0;
+      list-style: none;
+    }
+    .glance a {
+      display: block;
+      height: 100%;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: inherit;
+      text-decoration: none;
+    }
+    .glance a:hover { border-color: var(--muted); }
+    .glance a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    .glance .num { font: 600 13px var(--sans); color: var(--mosetter); letter-spacing: .06em; }
+    .glance strong { display: block; margin: 4px 0 4px; font: 600 19px/1.25 var(--serif); }
+    .glance span { font-size: 14px; color: var(--muted); }
+
+    /* Mosetter-Vorstellung */
+    .person {
+      margin: 36px 0 0;
+      padding: 20px 22px;
+      border-left: 3px solid var(--mosetter);
+      background: var(--mosetter-bg);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+    .person h2 { margin: 0 0 6px; font: 600 20px/1.3 var(--serif); }
+    .person p { margin: 0; max-width: 65ch; }
+    .person p + p { margin-top: 8px; }
+
+    /* Themen */
+    .topic { padding: 56px 0 8px; }
+    .topic + .topic { border-top: 1px solid var(--line); margin-top: 40px; }
+    .topic h2 {
+      margin: 0 0 6px;
+      font: 600 clamp(26px, 4vw, 32px)/1.15 var(--serif);
+    }
+    .topic .intro { margin: 0 0 22px; max-width: 62ch; font-size: 17px; color: var(--muted); }
+
+    .cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; align-items: start; }
+
+    .box {
+      padding: 20px 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .box.m { border-color: transparent; background: var(--mosetter-bg); }
+    .label {
+      display: inline-block;
+      margin: 0 0 10px;
+      font: 600 12px var(--sans);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .box.m .label { color: var(--mosetter); }
+    .box.s .label { color: var(--science); }
+
+    .box ul { margin: 0; padding: 0; list-style: none; }
+    .box li { position: relative; padding-left: 18px; }
+    .box li + li { margin-top: 10px; }
+    .box li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .62em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--muted);
+      opacity: .6;
+    }
+    .box.m li::before { background: var(--mosetter); opacity: 1; }
+    .box b { font-weight: 600; }
+
+    .note {
+      margin: 14px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .tip {
+      margin: 16px 0 0;
+      padding: 14px 18px;
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+      font-size: 15px;
+    }
+    .tip strong { font-weight: 600; }
+
+    .foods { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+    .foods li {
+      padding: 3px 11px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      font-size: 14px;
+    }
+
+    .week { width: 100%; margin: 12px 0 0; border-collapse: collapse; font-size: 15px; }
+    .week th, .week td { padding: 8px 0; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .week th { width: 38%; font-weight: 600; padding-right: 12px; }
+
+    .sources { font-size: 13px; color: var(--muted); }
+    .sources h2 { font: 600 16px var(--serif); color: var(--ink); margin: 0 0 8px; }
+    .sources ul { margin: 0; padding-left: 18px; }
+    .sources li + li { margin-top: 4px; }
+    .sources a { color: inherit; }
+
+    @media (max-width: 720px) {
+      .glance { grid-template-columns: 1fr; }
+      .cols { grid-template-columns: 1fr; }
+      .page { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="sitenav" aria-label="Seiten">
+    <a href="index.html">Politik bewegt Märkte</a>
+    <a href="gesundheit.html" aria-current="page">Gesund leben</a>
+  </nav>
+
+  <header class="masthead">
+    <p class="kicker">Tipps aus der Wissenschaft</p>
+    <h1>Gesund leben</h1>
+    <p class="lede">
+      Was wirklich in die Dose gehört, wann glutenfrei sinnvoll ist und welche Bewegung
+      Herz und Abwehr stärkt – mit den Ratschlägen von Dr. Kurt Mosetter im Vordergrund.
+    </p>
+  </header>
+
+  <div class="page">
+    <ul class="glance">
+      <li><a href="#ergaenzung"><span class="num">01</span><strong>Nahrungs&shy;ergänzung</strong><span>Wenig, aber gezielt</span></a></li>
+      <li><a href="#glutenfrei"><span class="num">02</span><strong>Glutenfrei</strong><span>Weniger Weizen, mehr Vielfalt</span></a></li>
+      <li><a href="#bewegung"><span class="num">03</span><strong>Bewegung</strong><span>Für Herz und Immunsystem</span></a></li>
+    </ul>
+
+    <section class="person" aria-labelledby="wer">
+      <h2 id="wer">Wer ist Kurt Mosetter?</h2>
+      <p>
+        Arzt und Heilpraktiker aus Konstanz. Er leitet dort das Zentrum für interdisziplinäre
+        Therapien, hat die Myoreflextherapie entwickelt und Profi-Fußballteams betreut.
+        Sein Ernährungskonzept heißt <b>Glycoplan</b>: wenig Zucker, Brot und Nudeln, dafür
+        genug Eiweiß – eine milde Form der kohlenhydratarmen Ernährung. Ein Ampelsystem zeigt,
+        was immer (grün), gelegentlich (gelb) oder besser nie (rot) auf den Teller kommt.
+      </p>
+      <p>
+        Auf dieser Seite steht zuerst, was Mosetter rät, daneben der Stand der Forschung.
+        Wo beides auseinandergeht, sagen wir es.
+      </p>
+    </section>
+
+    <!-- 1 -->
+    <section class="topic" id="ergaenzung" aria-labelledby="h-ergaenzung">
+      <h2 id="h-ergaenzung">Nahrungsergänzung</h2>
+      <p class="intro">Wer abwechslungsreich isst, braucht meist wenig. Ein paar Stoffe lohnen sich aber gezielt.</p>
+
+      <div class="cols">
+        <div class="box m">
+          <p class="label">Mosetter rät</p>
+          <ul>
+            <li><b>Omega-3-Fettsäuren</b> aus Algen- oder Fischöl als feste Ergänzung zum Speiseplan.</li>
+            <li><b>Galaktose und Mannose</b> statt Haushaltszucker: Einfachzucker, die ohne Insulin verwertet werden. Galaktose etwa als Süße im Tee.</li>
+            <li><b>Pflanzenstoffe</b> gegen stille Entzündungen, z. B. Curcumin, Boswellia (Weihrauch), Bromelain und Zimt.</li>
+            <li><b>Genug Eiweiß</b>: etwa 15 bis 30 % des Tellers – aus Lebensmitteln oder als Shake.</li>
+          </ul>
+        </div>
+
+        <div class="box s">
+          <p class="label">Stand der Forschung</p>
+          <ul>
+            <li>Für Gesunde mit normaler Ernährung sind Präparate laut BfR <b>meist überflüssig</b>.</li>
+            <li><b>Vitamin D</b>: 20 µg (800 IE) täglich, wenn die Haut kaum Sonne bekommt – etwa im Winter oder bei älteren Menschen.</li>
+            <li><b>Folsäure</b>: 400 µg täglich bei Kinderwunsch und bis zur 12. Schwangerschaftswoche; in der Schwangerschaft zusätzlich <b>Jod</b>.</li>
+            <li><b>Vitamin B12</b> bei veganer Ernährung. <b>Eisen</b> nur bei nachgewiesenem Mangel.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note">
+        Einordnung: Omega-3 und Vitamin D sind gut untersucht. Für die Gesundheitswirkung von Galaktose
+        und Mannose gibt es bisher kaum unabhängige Studien. Hohe Einzeldosen, vor allem von Vitamin D,
+        können schaden – Dosierung im Zweifel ärztlich klären.
+      </p>
+    </section>
+
+    <!-- 2 -->
+    <section class="topic" id="glutenfrei" aria-labelledby="h-glutenfrei">
+      <h2 id="h-glutenfrei">Glutenfreie Ernährung</h2>
+      <p class="intro">Für manche ist sie Pflicht, für andere eine Chance, den Speiseplan breiter aufzustellen.</p>
+
+      <div class="cols">
+        <div class="box m">
+          <p class="label">Mosetter rät</p>
+          <ul>
+            <li><b>Weniger Weizen und Zucker</b>: Pizza, Pasta, Brot und Süßes seltener essen.</li>
+            <li><b>Zeitweise glutenfrei</b> bei Autoimmunerkrankungen – oft zusammen mit dem Verzicht auf Milchzucker und Milcheiweiß.</li>
+            <li>Bei <b>Reizdarm</b> Gluten reduzieren und nur im Wechsel essen.</li>
+            <li>Sattmacher aus <b>Kichererbsen, Linsen, Hirse und Buchweizen</b>; Kartoffeln und Reis lieber mittags als abends.</li>
+          </ul>
+        </div>
+
+        <div class="box s">
+          <p class="label">Stand der Forschung</p>
+          <ul>
+            <li><b>Pflicht bei Zöliakie</b> – rund 1 % der Menschen, viele wissen es nicht. Auch bei ärztlich bestätigter Weizenallergie sinnvoll.</li>
+            <li>Für Gesunde ist ein Nutzen <b>bisher nicht belegt</b>.</li>
+            <li>Glutenfreie <b>Fertigprodukte</b> haben oft mehr Fett und Kalorien, weniger Ballaststoffe – und sind teurer.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip">
+        <strong>Von Natur aus glutenfrei:</strong>
+        <ul class="foods">
+          <li>Hirse</li><li>Buchweizen</li><li>Quinoa</li><li>Amarant</li><li>Reis</li>
+          <li>Mais / Polenta</li><li>Kartoffeln</li><li>Linsen</li><li>Kichererbsen</li>
+        </ul>
+      </div>
+
+      <p class="note">
+        Wichtig: Vor einer dauerhaften Umstellung auf Zöliakie testen lassen – der Test ist nur aussagekräftig,
+        solange man noch Gluten isst.
+      </p>
+    </section>
+
+    <!-- 3 -->
+    <section class="topic" id="bewegung" aria-labelledby="h-bewegung">
+      <h2 id="h-bewegung">Bewegung für Herz und Immunsystem</h2>
+      <p class="intro">Regelmäßig und moderat schlägt selten und extrem.</p>
+
+      <div class="cols">
+        <div class="box m">
+          <p class="label">Mosetter rät</p>
+          <ul>
+            <li><b>Moderater Sport</b> als fester Teil des Alltags – zusammen mit zuckerarmer Ernährung.</li>
+            <li><b>Muskeln pflegen</b>: Sie sind für ihn das größte Hormonsystem des Körpers und steuern Stoffwechsel und Entzündungen mit.</li>
+            <li><b>Bewegungsmangel</b> sieht er als häufigen Auslöser von Schmerzen.</li>
+            <li><b>Weniger Zucker</b>, weil zu viel davon die körpereigene Abwehr schwächt.</li>
+          </ul>
+        </div>
+
+        <div class="box s">
+          <p class="label">Stand der Forschung</p>
+          <ul>
+            <li><b>WHO</b>: pro Woche 150–300 Minuten moderat oder 75–150 Minuten intensiv, dazu an 2 Tagen Krafttraining.</li>
+            <li>Jede Bewegung zählt. Wer zu wenig aktiv ist, hat ein <b>20–30 % höheres Sterberisiko</b>.</li>
+            <li>Fast tägliches moderates Training senkt die Krankheitstage durch <b>Atemwegsinfekte</b> in Studien um 40–50 %.</li>
+            <li>Extreme Belastung wie ein Marathon kann das Infektrisiko <b>kurzfristig erhöhen</b>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip">
+        <strong>So kann eine Woche aussehen:</strong>
+        <table class="week">
+          <tr><th>5 × 30 Minuten</th><td>zügig gehen, Rad fahren, schwimmen – leicht außer Atem, Sprechen geht noch</td></tr>
+          <tr><th>2 × 20–30 Minuten</th><td>Kraft für alle großen Muskeln: Kniebeugen, Liegestütze, Rudern mit Band</td></tr>
+          <tr><th>Jeden Tag</th><td>langes Sitzen unterbrechen – Treppe statt Aufzug, kurze Gehpausen</td></tr>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <div class="sources">
+      <h2>Quellen</h2>
+      <ul>
+        <li>Mosetter: <a href="https://sportaerztezeitung.com/?p=13862">Interview, sportärztezeitung</a> ·
+          <a href="https://www.schwaebische.de/regional/tuttlingen/tuttlingen/zucker-macht-suechtiger-als-kokain-192669">Vortrag, Schwäbische Zeitung (2020)</a> ·
+          <a href="https://ganzemedizin.at/kurt-mosetters-glycoplan-kurs/">Glycoplan-Zusammenfassung (Dr. H. Retzek)</a> ·
+          <a href="https://shop.mosetter.de/Galactose_1">Galaktose, Dr. Mosetter Prinzip</a></li>
+        <li>Nahrungsergänzung: <a href="https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/gesundheitliche-risikobewertung-spezieller-lebensmittelgruppen/gesundheitliche-bewertung-von-nahrungsergaenzungsmitteln/">BfR</a> ·
+          <a href="https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/">DGE Vitamin D</a> ·
+          <a href="https://www.dge.de/gesunde-ernaehrung/gezielte-ernaehrung/ernaehrung-in-schwangerschaft-und-stillzeit/">DGE Schwangerschaft und Stillzeit</a> ·
+          <a href="https://www.bfr.bund.de/stellungnahme/einnahme-hoher-einzeldosen-vitamin-d-ueber-nahrungsergaenzungsmittel-im-abstand-von-tagen-oder-wochen-birgt-gesundheitliche-risiken/">BfR zu hohen Vitamin-D-Dosen</a></li>
+        <li>Gluten: <a href="https://dzg-online.de/was-ist-zoeliakie">Deutsche Zöliakie-Gesellschaft</a> ·
+          <a href="https://dzg-online.de/start-ein-glutenfreies-leben">DZG: glutenfreie Lebensmittel</a> ·
+          <a href="https://medizin-transparent.at/gluten/">Medizin transparent</a></li>
+        <li>Bewegung: <a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity">WHO</a> ·
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6523821/">Nieman &amp; Wentz 2019, Bewegung und Immunsystem</a></li>
+      </ul>
+      <p>Keine medizinische Beratung. Bei Beschwerden, Schwangerschaft oder Medikamenten vor einer Umstellung ärztlich beraten lassen.</p>
+    </div>
+  </footer>
+</body>
+</html>
