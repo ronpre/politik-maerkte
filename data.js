@@ -458,8 +458,8 @@ window.EVENTS = [
     decision: "Präsident Trump benennt Kevin Warsh als Nachfolger von Fed-Chef Powell.",
     channel: "Warsh gilt als Verfechter einer unabhängigen, eher straffen Geldpolitik – die Angst vor einer politisch gelenkten Fed und Geldentwertung lässt nach.",
     reactions: [
-      { asset: "Silber", class: "rohstoffe", move: -31.4, unit: "%", window: "1 Tag" },
-      { asset: "Gold", class: "rohstoffe", move: -11.4, unit: "%", window: "1 Tag", note: "Schluss bei 4.745 $ je Unze; einen Tag zuvor zeitweise rund 5.600 $" },
+      { asset: "Silber (Futures)", class: "rohstoffe", move: -31.4, unit: "%", window: "1 Tag", note: "schwächster Tag seit 1980" },
+      { asset: "Gold (COMEX-Futures)", class: "rohstoffe", move: -11.4, unit: "%", window: "1 Tag", note: "Settlement 4.745 $ je Unze; Spot rund −9,5 % nach Rekord von 5.595 $ am Vortag" },
       { asset: "Dollar-Index", class: "waehrung", move: 0.8, unit: "%", window: "1 Tag", note: "auf 97,09" },
       { asset: "S&P 500", class: "aktien", move: -0.4, unit: "%", window: "1 Tag", note: "intraday bis −1,1 %" }
     ],
@@ -475,8 +475,8 @@ window.EVENTS = [
     channel: "Durch die Meerenge fließt rund ein Fünftel des weltweiten Öls – fällt sie aus, drohen Angebotsengpass und Inflationsschub, besonders für Importeure wie Japan.",
     reactions: [
       { asset: "Brent", class: "rohstoffe", move: 9, unit: "%", window: "2. März (früher Handel)", note: "auf rund 79 $ je Barrel (intraday)" },
-      { asset: "Brent", class: "rohstoffe", move: null, unit: "%", window: "bis 9. März", note: "zeitweise über 119 $ je Barrel (intraday), rund 50 % über dem Vorkriegsniveau" },
-      { asset: "Nikkei 225", class: "aktien", move: null, unit: "%", window: "9. März", note: "Schluss mehr als −5 %, intraday bis −7 %" },
+      { asset: "Brent", class: "rohstoffe", move: null, unit: "%", window: "März", note: "am 9. März über 114 $, Hoch rund 119,50 $ am 18. März (intraday) – höchster Stand seit Juni 2022" },
+      { asset: "Nikkei 225", class: "aktien", move: -5.2, unit: "%", window: "9. März", note: "intraday mehr als −7 %" },
       { asset: "KOSPI", class: "aktien", move: null, unit: "%", window: "9. März", note: "rund −6 %, zeitweise −8 %" }
     ],
     aftermath: "Anfang April folgt eine Waffenruhe; der Konflikt flammt im Sommer erneut auf."
@@ -597,10 +597,12 @@ window.SOURCES = {
   ],
   "iran-krieg": [
     "https://www.aljazeera.com/economy/2026/3/2/oil-prices-rise-sharply-after-us-israeli-attacks-on-iran",
-    "https://www.aljazeera.com/economy/2026/3/9/oil-soars-past-100-a-barrel-amid-iran-war"
+    "https://www.aljazeera.com/economy/2026/3/9/oil-soars-past-100-a-barrel-amid-iran-war",
+    "https://www.malaymail.com/news/money/2026/03/09/oil-spike-sends-asian-equities-tumbling-amid-gulf-conflict-fears/211900"
   ],
   "midterms-2026": [
     "https://www.newschannel5.com/politics/economy/us-stocks-rally-toward-their-best-day-in-3-months-and-the-dow-soars-more-than-1-000-points",
-    "https://abc30.com/post/dow-surges-1000-points-democrats-take-control-congress/20015354/"
+    "https://abc30.com/post/dow-surges-1000-points-democrats-take-control-congress/20015354/",
+    "https://cbsnews.com/news/stock-market-soar-democrats-take-control-of-congress/"
   ]
 };
