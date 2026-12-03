@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politik bewegt Märkte – ein Zeitstrahl</title>
+  <meta name="description" content="Zeitstrahl politischer Entscheidungen und ihrer Wirkung auf Aktien, Anleihen, Währungen und Rohstoffe.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">Zeitstrahl</p>
+    <h1>Politik bewegt Märkte</h1>
+    <p class="lede">
+      Wie Zölle, Zinsentscheide, Haushaltspläne, Wahlen und Sanktionen auf Aktien, Anleihen,
+      Währungen und Rohstoffe durchschlagen – und über welchen Kanal.
+    </p>
+  </header>
+
+  <section class="controls" aria-label="Filter">
+    <div class="control-row">
+      <span class="control-label">Entscheidung</span>
+      <div class="chips" id="category-chips"></div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">Markt</span>
+      <div class="chips" id="asset-chips"></div>
+    </div>
+    <div class="control-row">
+      <label class="control-label" for="search">Suche</label>
+      <input id="search" type="search" placeholder="z. B. Zölle, Pfund, EZB …" autocomplete="off">
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <section class="overview" aria-label="Übersicht">
+    <div class="axis" id="axis"></div>
+  </section>
+
+  <main>
+    <ol class="timeline" id="timeline"></ol>
+    <p class="empty" id="empty" hidden>Keine Ereignisse passen zu den Filtern.</p>
+  </main>
+
+  <footer class="foot">
+    <p>
+      Werte gerundet und aus öffentlicher Berichterstattung zusammengetragen; keine Anlageberatung.
+      Marktbewegungen haben selten nur eine Ursache – der Zeitstrahl zeigt die zeitliche Nähe
+      und den plausiblen Wirkungskanal, keinen Beweis für Kausalität.
+    </p>
+    <p>Ereignisse ergänzen: <code>data.js</code> bearbeiten.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
