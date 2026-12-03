@@ -112,6 +112,19 @@
     });
   }
 
+  /* ---------- Quellen ---------- */
+  const SOURCES = window.SOURCES || {};
+  function sourcesHtml(id) {
+    const list = SOURCES[id];
+    if (!list || !list.length) return `<p class="sources">Quelle: qualitative Einordnung, keine Einzelwerte belegt</p>`;
+    const links = list.map((url) => {
+      let host = url;
+      try { host = new URL(url).hostname.replace(/^www\./, ""); } catch (e) {}
+      return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(host)}</a>`;
+    }).join(", ");
+    return `<p class="sources">${list.length > 1 ? "Quellen" : "Quelle"}: ${links}</p>`;
+  }
+
   /* ---------- Karten ---------- */
   function cardHtml(ev) {
     const rows = ev.reactions.map((r) => {
@@ -142,6 +155,7 @@
           <tbody>${rows}</tbody>
         </table>
         ${ev.aftermath ? `<p class="aftermath"><strong>Danach:</strong> ${esc(ev.aftermath)}</p>` : ""}
+        ${sourcesHtml(ev.id)}
       </article>
     </li>`;
   }

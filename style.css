@@ -267,6 +267,10 @@ main { padding-top: 48px; }
 .aftermath { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
 .aftermath strong { color: var(--ink); font-weight: 600; }
 
+.sources { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+.sources a { color: inherit; text-underline-offset: 2px; }
+.sources a:hover { color: var(--ink); }
+
 .empty { color: var(--muted); }
 
 .foot {

@@ -20,9 +20,8 @@
                 note    optionale Präzisierung
     aftermath Was folgte daraus?
 
-  HINWEIS: Werte sind gerundet und aus öffentlicher Berichterstattung zusammengetragen.
-  Vor einer Veröffentlichung bitte gegen Primärquellen (Börsen, Zentralbanken,
-  Kursdatenanbieter) prüfen.
+  HINWEIS: Werte sind gerundet und gegen die Berichte in window.SOURCES (unten)
+  abgeglichen. Neue Einträge bitte ebenfalls mit Quelle ergänzen.
 */
 
 window.CATEGORIES = {
@@ -66,7 +65,7 @@ window.EVENTS = [
     decision: "EZB-Präsident Draghi kündigt an, alles Nötige zu tun, um den Euro zu erhalten; im September folgt das OMT-Anleihekaufprogramm.",
     channel: "Die Zusage einer unbegrenzten Notenbank-Absicherung senkt das Ausfall- und Austrittsrisiko für Staatsanleihen der Peripherie.",
     reactions: [
-      { asset: "Spanien 10J-Rendite", class: "anleihen", move: null, unit: "%", window: "ca. 6 Wochen", note: "von rund 7,6 % auf unter 6 %" },
+      { asset: "Spanien 10J-Rendite", class: "anleihen", move: null, unit: "%", window: "ca. 6 Wochen", note: "von über 7,5 % (Ende Juli) auf rund 6 % (Anfang September)" },
       { asset: "Euro-Peripherie-Aktien", class: "aktien", move: null, unit: "%", window: "Wochen", note: "deutliche Erholung" }
     ],
     aftermath: "Gilt als Wendepunkt der Euro-Schuldenkrise – ohne dass OMT je eingesetzt wurde."
@@ -80,8 +79,8 @@ window.EVENTS = [
     decision: "Die Schweizerische Nationalbank gibt die Untergrenze von 1,20 Franken je Euro überraschend auf und senkt den Leitzins auf −0,75 %.",
     channel: "Der künstlich gedeckelte Franken wird schlagartig frei – Exporteure verlieren Preisvorteile, Fremdwährungskredite verteuern sich.",
     reactions: [
-      { asset: "EUR/CHF", class: "waehrung", move: -30, unit: "%", window: "intraday", note: "kurzzeitig bis rund 0,85" },
-      { asset: "SMI", class: "aktien", move: -8.7, unit: "%", window: "1 Tag" }
+      { asset: "EUR/CHF", class: "waehrung", move: -29, unit: "%", window: "intraday", note: "kurzzeitig bis 0,85; Schluss nahe 1,00" },
+      { asset: "SMI", class: "aktien", move: -8.7, unit: "%", window: "1 Tag", note: "stärkster Tagesverlust seit 1989" }
     ],
     aftermath: "Mehrere Devisenbroker geraten in Schieflage; Lehrstück über das Ende glaubwürdiger Zusagen."
   },
@@ -94,7 +93,7 @@ window.EVENTS = [
     decision: "Eine Mehrheit der Briten stimmt am 23. Juni für den Austritt aus der EU; das Ergebnis steht am Morgen des 24. fest.",
     channel: "Unsicherheit über Handelszugang, Investitionen und Finanzplatz London – das Pfund wird zum Ventil.",
     reactions: [
-      { asset: "GBP/USD", class: "waehrung", move: -8, unit: "%", window: "intraday", note: "tiefster Stand seit 1985" },
+      { asset: "GBP/USD", class: "waehrung", move: -8, unit: "%", window: "1 Tag", note: "intraday mehr als −10 %, bis 1,32 – tiefster Stand seit 1985" },
       { asset: "DAX", class: "aktien", move: -6.8, unit: "%", window: "1 Tag" },
       { asset: "FTSE 100", class: "aktien", move: -3.2, unit: "%", window: "1 Tag", note: "schwaches Pfund stützt Exporteure" },
       { asset: "Gold", class: "rohstoffe", move: 4.7, unit: "%", window: "1 Tag" }
@@ -110,9 +109,9 @@ window.EVENTS = [
     decision: "Wahlsieg mit Programm aus Steuersenkungen, Infrastrukturausgaben und Deregulierung.",
     channel: "Erwartung höherer Defizite und Inflation treibt Renditen; Banken und Industrie gelten als Gewinner („Trump Trade“).",
     reactions: [
-      { asset: "US-Aktienfutures", class: "aktien", move: -5, unit: "%", window: "Wahlnacht", note: "Limit-down, dann Umkehr" },
+      { asset: "S&P-500-Futures", class: "aktien", move: -5, unit: "%", window: "Wahlnacht", note: "Limit-down, dann Umkehr" },
       { asset: "Dow Jones", class: "aktien", move: 1.4, unit: "%", window: "1 Tag" },
-      { asset: "US 10J-Rendite", class: "anleihen", move: 40, unit: "Bp", window: "1 Woche" }
+      { asset: "US 10J-Rendite", class: "anleihen", move: 36, unit: "Bp", window: "1 Woche", note: "von 1,86 % auf 2,22 %" }
     ],
     aftermath: "Die Steuerreform folgt Ende 2017."
   },
@@ -183,8 +182,8 @@ window.EVENTS = [
     reactions: [
       { asset: "Brent", class: "rohstoffe", move: null, unit: "%", window: "bis 7. März", note: "Hoch nahe 139 $ je Barrel" },
       { asset: "Erdgas TTF", class: "rohstoffe", move: null, unit: "%", window: "bis 7. März", note: "intraday rund 345 €/MWh" },
-      { asset: "Weizen (CBOT)", class: "rohstoffe", move: null, unit: "%", window: "bis 8. März", note: "Rekordhoch" },
-      { asset: "DAX", class: "aktien", move: null, unit: "%", window: "bis 7. März", note: "deutliche Verluste, Tief um 12.400 Punkte" }
+      { asset: "Weizen (CBOT)", class: "rohstoffe", move: null, unit: "%", window: "bis 8. März", note: "Rekordhoch rund 13,63 $ je Bushel (intraday)" },
+      { asset: "DAX", class: "aktien", move: null, unit: "%", window: "bis 7. März", note: "deutliche Verluste" }
     ],
     aftermath: "Energiepreisschock befeuert Inflation – und damit die Zinswende."
   },
@@ -226,8 +225,8 @@ window.EVENTS = [
     decision: "Ungegenfinanzierte Steuersenkungen von rund 45 Mrd. £.",
     channel: "Märkte zweifeln an der Schuldentragfähigkeit; Pensionsfonds mit Hebel (LDI) müssen Anleihen verkaufen – eine Abwärtsspirale.",
     reactions: [
-      { asset: "GBP/USD", class: "waehrung", move: null, unit: "%", window: "bis 26. Sept.", note: "Rekordtief nahe 1,035" },
-      { asset: "UK 30J-Rendite", class: "anleihen", move: 120, unit: "Bp", window: "wenige Tage", note: "über 5 %" }
+      { asset: "GBP/USD", class: "waehrung", move: null, unit: "%", window: "26. Sept.", note: "Rekordtief 1,0327 (intraday)" },
+      { asset: "UK 30J-Rendite", class: "anleihen", move: 130, unit: "Bp", window: "3 Handelstage", note: "bis 5,09 % am 28. Sept., höchster Stand seit 2002" }
     ],
     aftermath: "Notkäufe der Bank of England (28.9.), Rücktritt von Truss am 20. Oktober."
   },
@@ -241,7 +240,7 @@ window.EVENTS = [
     channel: "Die Garantie verhindert einen Bank-Run, Anleger flüchten aber in sichere Anleihen und rechnen mit weniger Zinserhöhungen.",
     reactions: [
       { asset: "US-Regionalbanken (KRE)", class: "aktien", move: -12, unit: "%", window: "1 Tag" },
-      { asset: "US 2J-Rendite", class: "anleihen", move: -60, unit: "Bp", window: "1 Tag", note: "größter Tagesrückgang seit 1982" }
+      { asset: "US 2J-Rendite", class: "anleihen", move: null, unit: "Bp", window: "1 Tag", note: "stärkster Tagesrückgang seit den frühen 1980er-Jahren" }
     ],
     aftermath: "Credit Suisse wird eine Woche später von der UBS übernommen."
   },
@@ -257,7 +256,7 @@ window.EVENTS = [
       { asset: "Russell 2000", class: "aktien", move: 5.8, unit: "%", window: "1 Tag" },
       { asset: "S&P 500", class: "aktien", move: 2.5, unit: "%", window: "1 Tag" },
       { asset: "Bitcoin", class: "krypto", move: null, unit: "%", window: "1 Tag", note: "Rekordhoch über 75.000 $" },
-      { asset: "Dollar-Index", class: "waehrung", move: 1.6, unit: "%", window: "1 Tag" }
+      { asset: "Dollar-Index", class: "waehrung", move: null, unit: "%", window: "1 Tag", note: "rund +1,5 bis +1,7 %, einer der stärksten Tagesanstiege seit 2016" }
     ],
     aftermath: "Zollpolitik wird 2025 zum dominanten Marktthema."
   },
@@ -300,7 +299,7 @@ window.EVENTS = [
     decision: "Die reziproken Zölle werden für 90 Tage ausgesetzt (außer gegenüber China).",
     channel: "Das Extremszenario wird vom Tisch genommen – Leerverkäufer decken sich ein.",
     reactions: [
-      { asset: "Nasdaq Composite", class: "aktien", move: 12.2, unit: "%", window: "1 Tag" },
+      { asset: "Nasdaq Composite", class: "aktien", move: 12.2, unit: "%", window: "1 Tag", note: "stärkster Tag seit Januar 2001" },
       { asset: "S&P 500", class: "aktien", move: 9.5, unit: "%", window: "1 Tag", note: "stärkster Tag seit 2008" }
     ],
     aftermath: "Zeigt, wie stark Kurse an einzelnen politischen Ankündigungen hängen."
@@ -345,7 +344,7 @@ window.EVENTS = [
     channel: "Politischer Stillstand wird selbst zum Risiko; paradoxerweise flüchten Anleger trotzdem in US-Staatsanleihen und Gold.",
     reactions: [
       { asset: "S&P 500", class: "aktien", move: -6.7, unit: "%", window: "8. August" },
-      { asset: "Gold", class: "rohstoffe", move: null, unit: "%", window: "bis 23. August", note: "Rekord über 1.900 $ je Unze" },
+      { asset: "Gold", class: "rohstoffe", move: null, unit: "%", window: "bis 23. August", note: "Rekord rund 1.911 $ je Unze (intraday)" },
       { asset: "US 10J-Rendite", class: "anleihen", move: null, unit: "Bp", window: "August", note: "fällt trotz Herabstufung" }
     ],
     aftermath: "Schuldenobergrenzen-Streits wiederholen sich 2013 und 2023."
@@ -359,7 +358,7 @@ window.EVENTS = [
     decision: "Fed-Chef Bernanke deutet an, die Anleihekäufe bald zu drosseln.",
     channel: "Schon das Signal weniger Notenbank-Liquidität verteuert Kapital – besonders für Schwellenländer mit Leistungsbilanzdefizit.",
     reactions: [
-      { asset: "US 10J-Rendite", class: "anleihen", move: 140, unit: "Bp", window: "Mai–Sept.", note: "von rund 1,6 % auf etwa 3 %" },
+      { asset: "US 10J-Rendite", class: "anleihen", move: 100, unit: "Bp", window: "Mai–Dez.", note: "von rund 2 % (22. Mai) auf etwa 3 % (September und Jahresende)" },
       { asset: "Schwellenländer-Währungen", class: "waehrung", move: null, unit: "%", window: "Sommer", note: "„Fragile Five“ geraten unter Druck, Rupie auf Rekordtief" }
     ],
     aftermath: "Seitdem kündigen Notenbanken Kurswechsel deutlich vorsichtiger an."
@@ -384,12 +383,12 @@ window.EVENTS = [
     region: "China",
     category: "geld",
     title: "China wertet den Yuan ab",
-    decision: "Die Volksbank Chinas ändert die Festsetzung des Referenzkurses und lässt den Yuan an einem Tag rund 1,9 % fallen.",
+    decision: "Die Volksbank Chinas ändert die Festsetzung des Referenzkurses und lässt den Yuan an einem Tag um knapp 2 % fallen.",
     channel: "Signal schwächeren Wachstums und Angst vor einem Abwertungswettlauf – Rohstoffe und Schwellenländer geraten unter Druck.",
     reactions: [
       { asset: "USD/CNY", class: "waehrung", move: null, unit: "%", window: "1 Tag", note: "stärkste Abwertung seit 1994" },
       { asset: "Shanghai Composite", class: "aktien", move: -8.5, unit: "%", window: "24. August" },
-      { asset: "Dow Jones", class: "aktien", move: null, unit: "%", window: "24. August", note: "intraday über 1.000 Punkte im Minus" }
+      { asset: "Dow Jones", class: "aktien", move: null, unit: "%", window: "24. August", note: "zur Eröffnung über 1.000 Punkte im Minus, Schluss −588 Punkte" }
     ],
     aftermath: "Der Crash im August 2015 trifft weltweit die Aktienmärkte."
   },
@@ -402,8 +401,8 @@ window.EVENTS = [
     decision: "Nach dem Veto des Präsidenten gegen einen euroskeptischen Finanzminister droht eine Neuwahl als Abstimmung über den Euro.",
     channel: "Das Euro-Austrittsrisiko wird wieder eingepreist – zuerst bei kurzlaufenden italienischen Anleihen.",
     reactions: [
-      { asset: "Italien 2J-Rendite", class: "anleihen", move: 150, unit: "Bp", window: "1 Tag", note: "mehr als 150 Bp, größter Anstieg seit Jahrzehnten" },
-      { asset: "FTSE MIB", class: "aktien", move: -2.7, unit: "%", window: "1 Tag" }
+      { asset: "Italien 2J-Rendite", class: "anleihen", move: 150, unit: "Bp", window: "1 Tag", note: "mehr als 150 Bp, größter Tagesanstieg seit 1992" },
+      { asset: "FTSE MIB", class: "aktien", move: -2.1, unit: "%", window: "1 Tag", note: "intraday rund −3 %" }
     ],
     aftermath: "Wenige Tage später steht eine Koalitionsregierung, die Märkte beruhigen sich."
   },
@@ -431,7 +430,7 @@ window.EVENTS = [
     channel: "Mögliche Regierungen von Rand-Parteien mit teuren Programmen wecken Zweifel an Frankreichs Haushaltsdisziplin.",
     reactions: [
       { asset: "CAC 40", class: "aktien", move: -6.2, unit: "%", window: "1 Woche", note: "schwächste Woche seit März 2022" },
-      { asset: "Frankreich–Bund-Spread", class: "anleihen", move: null, unit: "Bp", window: "1 Woche", note: "rund 80 Bp, höchster Stand seit 2017" },
+      { asset: "Frankreich–Bund-Spread", class: "anleihen", move: null, unit: "Bp", window: "1 Woche", note: "zeitweise rund 80 Bp, höchster Stand seit Jahren" },
       { asset: "Französische Bankaktien", class: "aktien", move: null, unit: "%", window: "1 Woche", note: "überdurchschnittliche Verluste" }
     ],
     aftermath: "Ein Parlament ohne Mehrheit; die Haushaltsfrage bleibt ein Dauerthema."
@@ -446,8 +445,102 @@ window.EVENTS = [
     channel: "Kredite in billigen Yen zur Finanzierung anderer Anlagen („Carry Trade“) werden aufgelöst – verstärkt durch schwache US-Arbeitsmarktdaten.",
     reactions: [
       { asset: "Nikkei 225", class: "aktien", move: -12.4, unit: "%", window: "5. August", note: "größter Tagesverlust seit 1987" },
-      { asset: "Yen", class: "waehrung", move: null, unit: "%", window: "Juli–August", note: "USD/JPY von rund 161 auf etwa 142" }
+      { asset: "Yen", class: "waehrung", move: null, unit: "%", window: "10. Juli – 5. Aug.", note: "USD/JPY von rund 162 auf intraday 141,7" }
     ],
     aftermath: "Der Nikkei holt einen Großteil der Verluste in den Folgetagen wieder auf."
   }
 ];
+
+/*
+  Belege je Ereignis (Schlüssel = id). Werte im Dezember 2026 gegen diese
+  Berichte abgeglichen. Ereignisse ohne Eintrag sind nur qualitativ beschrieben.
+*/
+window.SOURCES = {
+  "tarp-ablehnung": [
+    "https://money.cnn.com/2008/09/29/markets/markets_newyork/"
+  ],
+  "euro-rettungsschirm": [
+    "https://www.cnbc.com/2010/05/10/topwrap-7shock-and-awe-euro-rescue-lifts-global-markets.html"
+  ],
+  "us-schuldenstreit-2011": [
+    "https://money.cnn.com/2011/08/08/markets/markets_newyork/index.htm",
+    "https://en.mercopress.com/2011/08/23/gold-glitters-on-fear-to-an-all-time-high-of-1.910-dollars-on-tuesday"
+  ],
+  "draghi": [
+    "https://www.bloomberg.com/news/articles/2012-07-26/spanish-italian-bonds-climb-as-draghi-pledges-to-preserve-euro",
+    "https://www.bruegel.org/blog-post/chart-week-ecbs-power-spanish-and-italian-bond-yields"
+  ],
+  "taper-tantrum": [
+    "https://fredblog.stlouisfed.org/2021/08/no-taper-tantrum-this-time"
+  ],
+  "snb-mindestkurs": [
+    "https://www.swissinfo.ch/eng/bloomberg/stocks-in-switzerland-slump-after-snb-abandons-exchange-rate-cap/41217630"
+  ],
+  "ezb-qe": [
+    "https://fortune.com/2015/01/23/european-markets-in-carnival-mood-after-ecbs-qe-promise/"
+  ],
+  "yuan-abwertung": [
+    "https://fortune.com/2015/08/24/dow-plunges-1000-points-stocks-markets/"
+  ],
+  "brexit": [
+    "https://www.bloomberg.com/news/articles/2016-06-24/brexit-aftershocks-buffet-markets-cameron-quits-as-u-k-premier"
+  ],
+  "trump-2016": [
+    "https://www.bloomberg.com/news/articles/2016-11-09/tumble-in-u-s-stock-futures-push-losses-to-limit-down-trigger",
+    "https://www.stlouisfed.org/publications/regional-economist/first_quarter_2017/after-years-of-decline-yields-on-us-treasuries-rise"
+  ],
+  "stahlzoelle": [
+    "https://money.cnn.com/2018/03/01/investing/dow-jones-trump-tariffs"
+  ],
+  "italien-2018": [
+    "https://www.bloomberg.com/news/articles/2018-05-29/italian-two-year-bond-yields-climb-to-highest-level-since-2013"
+  ],
+  "yuan-7": [
+    "https://www.npr.org/2019/08/05/748439036/treasury-declares-china-a-currency-manipulator-escalating-trade-war"
+  ],
+  "fed-notsenkung": [
+    "https://www.axios.com/2020/03/16/coronavirus-stock-market-halted-again"
+  ],
+  "corona-bazooka": [
+    "https://fortune.com/2020/03/24/dow-jones-today-djia-stock-market-news-sp-500-congress-stimulus-bill-coronavirus-aid/",
+    "https://www.wealthmanagement.com/equities/that-was-fast-stock-rally-propels-s-p-500-20-past-march-lows"
+  ],
+  "russland-sanktionen": [
+    "https://qz.com/2138680/natural-gas-prices-in-europe-hit-an-all-time-high",
+    "https://www.bloomberg.com/news/articles/2022-03-08/wheat-soars-to-record-surpassing-high-during-global-food-crisis"
+  ],
+  "zinswende-2022": [
+    "https://www.nasdaq.com/articles/2022-review-and-outlook"
+  ],
+  "mini-budget": [
+    "https://www.bankofengland.co.uk/quarterly-bulletin/2023/2023/financial-stability-buy-sell-tools-a-gilt-market-case-study",
+    "https://www.cnbc.com/2022/09/27/3-charts-show-the-uks-market-meltdown.html"
+  ],
+  "svb": [
+    "https://www.etf.com/sections/news/regional-bank-etfs-battered-svb-fallout-spreads",
+    "https://www.bloomberg.com/news/articles/2023-03-13/traders-see-fed-just-about-done-yields-plunge-most-since-1980s"
+  ],
+  "macron-neuwahl": [
+    "https://bnnbloomberg.ca/macron-election-call-sends-french-markets-to-worst-week-in-years-1.2085269"
+  ],
+  "boj-carry": [
+    "https://fortune.com/asia/2024/08/06/japan-nikkei-index-recovers-from-worst-plunge-since-1987"
+  ],
+  "trump-2024": [
+    "https://abcnews.go.com/amp/Business/wireStory/major-us-stock-indexes-fared-wednesday-1162024-115579638"
+  ],
+  "schuldenbremse": [
+    "https://boerse-frankfurt.de/news/bonds-strongest-rise-in-yields-since-1990",
+    "https://www.swissinfo.ch/eng/european-stocks-rebound-on-germany-spending-plans,-tariff-hopes/88966576"
+  ],
+  "liberation-day": [
+    "https://spglobal.com/spdji/en/commentary/article/us-equities-market-attributes",
+    "https://www.barchart.com/story/news/31744386/stock-plunge-as-trade-war-escalates"
+  ],
+  "zollpause": [
+    "https://finance.yahoo.com/news/p-500-recovered-losses-215247252.html"
+  ],
+  "genf": [
+    "https://www.pbs.org/newshour/economy/dow-leaps-1100-points-following-a-90-day-truce-in-the-u-s-china-trade-war"
+  ]
+};
